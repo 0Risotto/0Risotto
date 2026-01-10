@@ -1,10 +1,6 @@
+<img width="2125" height="575" alt="github-header-banner" src="https://github.com/user-attachments/assets/93d8fbdb-2782-4dad-8bf9-f5ba8c2a1024" />
 
-<img width="850" height="100" alt="github-header-banner" src="https://github.com/user-attachments/assets/67140024-93ae-4066-b5df-fecd16e21423" />
-
-
-
-
-<h2 align="left">📓 About Me:</h2>
+<h2 align="left">📓 About Me</h2>
 <img align="right" height="150" src="https://i.imgflip.com/9rcxbi.jpg"  />
 
 <p align="left">I’m a Computer Information Systems (CIS) student at the University of Jordan,<br>focusing on programming languages, low-level programming,<br>and building interpreters and compilers.<br><br>I’m currently working on projects that align with these interests, honing my skills in systems programming and software development.<br>My long-term goal is to become a system architect or a compiler engineer, contributing to the design and optimization of robust and efficient software systems.</p>
@@ -13,7 +9,7 @@
 <h2 align="left">Tech Stack</h2>
 <h3 align="left">Programming Languages</h3>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java" height="50" style="margin-right:8px;" alt="java logo" />
+  <img src="https://skillicons.dev/icons?i=java" height="35" style="margin-right:8px;" alt="java logo" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="50" style="margin-right:8px;" alt="javascript logo" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="50" style="margin-right:8px;" alt="typescript logo" />
   <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge" height="50" style="margin-right:8px;" alt="cplusplus logo" />

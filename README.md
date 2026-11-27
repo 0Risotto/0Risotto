@@ -1,7 +1,4 @@
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/93d8fbdb-2782-4dad-8bf9-f5ba8c2a1024" alt="GitHub Header Banner" width="100%" />
-</p>
 
 <p align="center">
   <b>Software Development Engineer · AI/ML Engineering · Full-Stack Development · Cloud & Systems</b>
